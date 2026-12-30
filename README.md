@@ -18,3 +18,7 @@ pip install -r requirements.txt
    ```bash
    python generate.py
    ```
+
+# Demo Image:
+1. Yellow Triangle
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/2a4f6b3f-9128-447f-bc7e-7316a5b0387e" />
